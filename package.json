@@ -1,0 +1,26 @@
+{
+  "name": "knowledge-os",
+  "version": "1.0.0",
+  "description": "Knowledge OS - Cloudflare Workers + Hono monorepo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:worker": "wrangler dev packages/worker/src/index.ts",
+    "deploy:worker": "wrangler deploy packages/worker/src/index.ts",
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "type-check": "turbo type-check"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241218.0",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2",
+    "wrangler": "^3.101.0"
+  },
+  "packageManager": "pnpm@9.15.1",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}

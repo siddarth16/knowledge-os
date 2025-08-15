@@ -1,0 +1,26 @@
+name = "knowledge-os-worker"
+main = "src/index.ts"
+compatibility_date = "2025-01-14"
+
+[vars]
+ALLOWED_ORIGINS = "http://localhost:3000"
+
+# Bindings will be configured after resources are created
+# Uncomment and configure after running resource creation commands:
+
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "knowledge_os"
+# database_id = "your-database-id"
+
+# [[kv_namespaces]]
+# binding = "CACHE"
+# id = "your-kv-namespace-id"
+
+# [[r2_buckets]]
+# binding = "FILES"
+# bucket_name = "knowledge-files"
+
+# [[queues]]
+# binding = "INGEST_QUEUE"
+# queue = "ingest-queue"
